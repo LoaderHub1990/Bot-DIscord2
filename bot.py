@@ -9,7 +9,7 @@ import datetime
 import aiohttp
 init(autoreset=True)
 
-TOKEN = 'MTUyMzM4ODgwMDUxMDk4ODMyOQ.Ge5kUJ.bTY8Dvu3uImsFiflo7edE7iLLRPlkXTeIx3ge0'
+TOKEN = 'MTUxMjY4ODM5MTQyMTAzNDU0Ng.GXD4vW.rK1hUFmPyMw9tWEHTFSAsDXy5TZ6Y4lyY1Oi18'
 OWNER_ID = 1429501061877469304
 blacklist = set()
 
